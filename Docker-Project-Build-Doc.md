@@ -15,5 +15,5 @@ This will now pull the files related to the yaml file using the docker-compose a
 This will start all the necessary docker containers that Zabbix is using to run. 
 After this go to the ip address of the machine that the docker-compose for Zabbix was installed on and you can log in with the default username of Admin and password of zabbix. During this process due to the large amount of containers zabbix uses to run it can take awhile for it to first load the webpage. 
 
-#Customization of Docker Compose File
+# Customization of Docker Compose File
 In the yaml file I increased the memory reservations from 256M to 512M and changed the stop_grace_period from 30 seconds to 60 seconds. 
